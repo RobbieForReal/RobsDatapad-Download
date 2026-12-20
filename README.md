@@ -1,8 +1,8 @@
-# Stardust StarForge
+# Rob's Datapad
 
 **A desktop field manual for Star Citizen's mining, salvage, crafting, trade and contract loops.**
 
-> ⚠️ **Early access.** StarForge is a work in progress shared with friends. Expect things to change, move or break
+> ⚠️ **Early access.** Rob's Datapad is a work in progress shared with friends. Expect things to change, move or break
 > between versions, and expect some data to be missing or wrong while it catches up with each patch.
 > If something looks off, say so: that's how it gets better.
 
@@ -10,7 +10,7 @@
 
 ## What it does
 
-StarForge puts the information you'd otherwise dig through a dozen sites for into one fast Windows app. It reads
+Rob's Datapad puts the information you'd otherwise dig through a dozen sites for into one fast Windows app. It reads
 the game's own files each patch, so its numbers come from the game, not guesswork.
 
 - **World:** every planet, moon, asteroid field, station and jump point in Stanton, Pyro and Nyx: what ores
@@ -42,8 +42,15 @@ Your hangar, inventory and settings stay on your PC.
 
 Requires Windows 10 or 11.
 
+## Support Rob's Datapad
+
+Rob's Datapad is free, and nothing in it is locked behind a payment. If it saves you time and you'd like to chip in,
+you can leave a tip or a monthly thank-you on Ko-fi. Support is a voluntary gift and isn't refundable.
+
+<a href="https://ko-fi.com/X8X4D8NP1"><img height="36" src="https://storage.ko-fi.com/cdn/kofi2.png?v=3" alt="Support Rob's Datapad on Ko-fi"></a>
+
 ---
 
-© Stardust StarForge. **All rights reserved**: the app and its data are for personal use with the app only; see
-[LICENSE](LICENSE.md). StarForge is a fan project and isn't affiliated with Cloud Imperium Games or Roberts Space
+© Rob's Datapad. **All rights reserved**: the app and its data are for personal use with the app only; see
+[LICENSE](LICENSE.md). Rob's Datapad is a fan project and isn't affiliated with Cloud Imperium Games or Roberts Space
 Industries. Star Citizen® is a registered trademark of Cloud Imperium Rights LLC.
