@@ -1,7 +1,7 @@
 {
-  "version": 98,
+  "version": 100,
   "gameVersion": "5.0.0 (13468618)",
   "minAppVersion": "0.1.0",
-  "sha256": "527765b01aaf9af2dd7b39013639a825775b969db3ea3f0a8de32c954e5277a1",
-  "bytes": 929596
+  "sha256": "0c38ac2e02ef21402e0d112ac158e11989de8ec71eb306b14f02f99bbb68cc3e",
+  "bytes": 929594
 }
